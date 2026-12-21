@@ -342,6 +342,8 @@ typeof flexibility !== "undefined" && flexibility(document.documentElement);
 .tk-media{background:#000;border-radius:16px;overflow:hidden;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
 .tk-media video{width:100%;height:100%;object-fit:cover;display:block}
 .tk-media svg{width:78%;height:auto}
+.tk-media.tk-short{aspect-ratio:9/16;max-width:360px;width:100%;margin:0 auto}
+.tk-media iframe{width:100%;height:100%;border:0;display:block}
 .tk-btn{display:inline-block;margin-top:8px;padding:12px 22px;border-radius:8px;background:#a60000;color:#fff!important;text-decoration:none!important;font-size:14px}
 @media (max-width:900px){.tk-grid,.tk-split{grid-template-columns:1fr}.tk-stats{grid-template-columns:repeat(2,1fr)}.tk-h2{font-size:32px}.tk-split .tk-h2,.tk-split .tk-eyebrow,.tk-split .tk-lead{text-align:center}}
 </style>
@@ -390,19 +392,8 @@ typeof flexibility !== "undefined" && flexibility(document.documentElement);
     <li>Next: replays at the venue, seconds after each exchange.</li>
    </ul>
   </div>
-  <div class="tk-media" id="replay-media">
-   <!-- When the render is ready, replace this svg with:
-   <video src="wp-content/uploads/2026/12/hema-3d-replay.mp4" autoplay muted loop playsinline></video> -->
-   <svg viewBox="0 0 320 180" aria-label="Two fencers with longswords" role="img">
-    <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-     <circle cx="100" cy="52" r="10"/><path d="M100 62 L104 104 L88 146 M104 104 L124 146 M101 74 L128 82"/>
-     <circle cx="220" cy="52" r="10"/><path d="M220 62 L216 104 L232 146 M216 104 L196 146 M219 74 L192 82"/>
-    </g>
-    <g stroke="#a60000" stroke-width="4" stroke-linecap="round">
-     <path d="M128 82 L178 40"/><path d="M192 82 L150 34"/>
-    </g>
-    <path d="M40 160 H280" stroke="#666" stroke-width="2"/>
-   </svg>
+  <div class="tk-media tk-short" id="replay-media">
+   <iframe src="https://www.youtube.com/embed/uAJt0rCpImA" title="3D HEMA reconstruction for judging test" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
  </div>
 </section>
